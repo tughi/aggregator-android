@@ -6,7 +6,7 @@ author: Tughi
 tags: classic
 ---
 
-While moving Aggregator to the Material You design this year (and reading some very angry reviews about it), I felt that the story behind these changes was missing. So here's the history of Aggregator in pictures, from its first release to today.
+While moving Aggregator to the Material You design this year (and reading some angry reviews about it), I felt that the story behind these changes was missing. So here's the history of Aggregator in pictures, from its first release to today.
 
 ---
 
@@ -16,7 +16,7 @@ While moving Aggregator to the Material You design this year (and reading some v
 ## 2011
 {: align="center"}
 
-The first release was a plain list of feeds with unread counts and a built-in reader, and it already had the feature that set it apart: filtering. Each feed could have filters like "title starts with" or "title contains", and a filter mode that either showed only the matching items or hid them. Creating one was as simple as long-pressing a feed item, which started a new filter from its title. Users welcomed the app from the start, and that kept me motivated to improve it, not just for myself.
+I started Aggregator because I wanted a feed reader that works the way I read. The first release was a plain list of feeds with unread counts and a built-in reader, and it already had the feature that set it apart: filtering. Each feed could have filters like "title starts with" or "title contains", and a filter mode that either showed only the matching items or hid them. Creating one was as simple as long-pressing a feed item, which started a new filter from its title. Users welcomed the app from the start, and that kept me motivated to improve it, not just for myself.
 
 *Aggregator 0.7*
 
@@ -143,7 +143,7 @@ I started Aggregator Next from scratch, so I could play with new ideas. The plan
 ## 2026
 {: align="center"}
 
-Google announced at Google I/O this year that Android development is going "Compose First", and with the Aggregator Next experiment finished, I decided it was time to resume work on the classic app, which had become quite outdated. I started moving it to Compose and the Material You design, brought over the swipe gestures from Aggregator Next and added initial support for foldables. Entries can now show their images, subscribing previews the latest entries before you add a feed, and a new support screen invites you to share feedback and ideas.
+By this year the classic app had become quite outdated, and with the Aggregator Next experiment finished, it was time to resume work on it. I started moving it to the Material You design and to Compose, the toolkit Google now puts first for Android apps. I also brought over the swipe gestures from Aggregator Next and added initial support for foldables. Entries can now show their images, subscribing previews the latest entries before you add a feed, and a new support screen invites you to share feedback and ideas.
 
 *Aggregator 26.12.001*
 
@@ -158,4 +158,4 @@ Google announced at Google I/O this year that Android development is going "Comp
 
 ---
 
-Looking back at these screenshots, Aggregator changed its look every few years, but the idea stayed the same: a simple way to read your feeds and to filter out what you don't care about. I know that changes sometimes break what you got used to and aren't always welcome, but Aggregator needs to keep up, so that it still feels like a real Android app. If something you relied on is missing or feels wrong, tell me through the support screen. Fifteen years later, your feedback is still what keeps me improving it.
+Looking back at these screenshots, Aggregator changed its look every few years, but the idea stayed the same: a simple way to read your feeds and to filter out what you don't care about. I know that changes sometimes break what you got used to and aren't always welcome, but Aggregator needs to keep up, so that it still feels like a real Android app. If something you relied on is missing or feels wrong, tell me through the app's support screen or in the [discussions on GitHub](https://github.com/tughi/aggregator-android/discussions). Fifteen years later, your feedback is still what keeps me improving it.
